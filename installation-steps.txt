@@ -1,0 +1,37 @@
+WORDPRESS LOCAL INSTALLATION
+
+Project Name: My First WordPress Website
+
+Tools Used:
+1. WordPress
+2. LocalWP
+3. Windows Operating System
+
+Installation Steps:
+
+Step 1: Downloaded LocalWP from the official website.
+
+Step 2: Installed LocalWP on the computer.
+
+Step 3: Opened the LocalWP application.
+
+Step 4: Created a new WordPress site.
+
+Step 5: Entered the website name.
+
+Step 6: Configured the local environment.
+
+Step 7: Created WordPress admin login details.
+
+Step 8: Opened the WordPress dashboard.
+
+Step 9: Checked whether the website was working properly.
+
+Input:
+Website Name: My First WordPress Website
+
+Output:
+Successfully created a local WordPress website.
+
+Security:
+No passwords or API keys were uploaded to GitHub.
